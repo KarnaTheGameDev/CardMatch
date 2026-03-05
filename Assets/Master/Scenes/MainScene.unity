@@ -1622,6 +1622,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 640250b6a3f3f2247933db051df03651, type: 2}
   - {fileID: 11400000, guid: 3248e213dd2e6574b91db282ed1e54de, type: 2}
   - {fileID: 11400000, guid: e20c3fc7d98c0f146be6d9f6ee646b3e, type: 2}
+  - {fileID: 11400000, guid: 66bd6ca84b406ac4e82e2f8e0e785e0d, type: 2}
+  - {fileID: 11400000, guid: 5eb251b958f93694ca01285d431462a7, type: 2}
+  - {fileID: 11400000, guid: a9cfc9535571028488042369fa19388a, type: 2}
+  - {fileID: 11400000, guid: 3045cebf9bd423b488dd5919ef506006, type: 2}
+  - {fileID: 11400000, guid: 357262bb601b979498b09c8817d8c857, type: 2}
+  - {fileID: 11400000, guid: eed0689ad7e6dc946a6740c6f4455d1e, type: 2}
+  - {fileID: 11400000, guid: 5b6f75f8f5b0fea4dbc52a1524c10a15, type: 2}
   cardBackSprite: {fileID: 21300000, guid: da88be8ca3dcfeb42a4538e98532fdb1, type: 3}
   gridLayout: {fileID: 0}
 --- !u!4 &1067516657
@@ -2077,7 +2084,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1379036352}
   - component: {fileID: 1379036355}
-  - component: {fileID: 1379036356}
   m_Layer: 5
   m_Name: Puzzel Field
   m_TagString: Untagged
@@ -2128,20 +2134,6 @@ MonoBehaviour:
   m_Spacing: {x: 50, y: 50}
   m_Constraint: 0
   m_ConstraintCount: 4
---- !u!114 &1379036356
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1379036351}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_HorizontalFit: 2
-  m_VerticalFit: 2
 --- !u!1 &1412131938
 GameObject:
   m_ObjectHideFlags: 0
