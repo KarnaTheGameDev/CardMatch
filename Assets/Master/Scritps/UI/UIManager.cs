@@ -68,16 +68,19 @@ public class UIManager : MonoBehaviour
     public void SelectEasy()
     {
         selectedDifficulty = DifficultyType.Easy;
+        OnStartButton();
     }
 
     public void SelectMedium()
     {
         selectedDifficulty = DifficultyType.Medium;
+        OnStartButton();
     }
 
     public void SelectHard()
     {
         selectedDifficulty = DifficultyType.Hard;
+        OnStartButton();
     }
 
     public void OnStartButton()

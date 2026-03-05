@@ -26,19 +26,21 @@ public class AddButtonsScripts : MonoBehaviour
     {
         int gridSizeX = 2;
         int gridSizeY = 2;
-        gridLayout.cellSize = new Vector2(250, 250);
+        gridLayout.cellSize = new Vector2(230, 250);
+        gridLayout.spacing = new Vector2(50, 50);
 
         if (difficulty == DifficultyType.Medium)
         {
             gridSizeX = 2;
             gridSizeY = 3;
-            gridLayout.cellSize = new Vector2(200, 200);
+            gridLayout.cellSize = new Vector2(180, 200);
         }
         else if (difficulty == DifficultyType.Hard)
         {
-            gridSizeX = 5;
-            gridSizeY = 6;
-            gridLayout.cellSize = new Vector2(150, 150);
+            gridSizeX = 3;
+            gridSizeY = 10;
+            gridLayout.spacing = new Vector2(30, 50);
+            gridLayout.cellSize = new Vector2(140, 150);
         }
 
         int totalCards = gridSizeX * gridSizeY;
